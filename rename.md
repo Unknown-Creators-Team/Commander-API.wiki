@@ -6,6 +6,15 @@ rename(リネーム)を使うことでプレイヤーの表示名を変更でき
 `/tag Nano add "rename:Test Name"`<br><br>
 こうすることでNanoの表示上のネームタグが「Test Name」に変更されます<br>
 
+ネームタグを変更する<br>
+`/tag "player" add "rename:New Name"`<br><br>
+
+ネームタグの色を変更する<br>
+`/tag "player" add "rename:§c{name}"`<br><br>
+
+ネームタグにスコアボードを追加する<br>
+`/tag "player" add "rename:{name} ([health])"`<br><br>
+
 ### 注意点
 **チャットやメニューに表示される名前は変わりません**
 
