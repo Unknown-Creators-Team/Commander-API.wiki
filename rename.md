@@ -24,7 +24,7 @@ rename(リネーム)を使ってプレイヤーの表示名を変更しまう。
 元の名前を含ませます。<br>
 `/tag "Notch" add "rename:God {name}"`<br>
 変更後の結果: `God Notch`<br>
-### score:<objective>
+### score:\<objective\>
 名前にスコアを含ませます。<br>
 `/tag "Notch" add "rename:{name} [{score:point}]"`<br>
 変更後の結果: `Notch [64]`<br>
