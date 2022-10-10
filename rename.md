@@ -4,15 +4,15 @@ rename(リネーム)を使ってプレイヤーの表示名を変更しまう。
 
 ネームタグを変更する<br>
 `/tag "Notch" add "rename:Steve"`<br>
-変更後の結果: `Steve`<br><br>
+変更後の結果 : `Steve`<br><br>
 
 ネームタグの色を変更する<br>
 `/tag "Notch" add "rename:§c{name}"`<br>
-変更後の結果: `§cNotch`<br><br>
+変更後の結果 : `§cNotch`<br><br>
 
 ネームタグにスコアボードを追加する<br>
 `/tag "Notch" add "rename:{name} [{score:health}]"`<br>
-変更後の結果: `Notch [20]`<br><br>
+変更後の結果 : `Notch [20]`<br><br>
 
 ## 注意
 * チャットやメニューに表示されるプレイヤー名は変わりません。
@@ -23,8 +23,8 @@ rename(リネーム)を使ってプレイヤーの表示名を変更しまう。
 ### name
 元の名前を含ませます。<br>
 `/tag "Notch" add "rename:God {name}"`<br>
-変更後の結果: `God Notch`<br>
+変更後の結果 : `God Notch`<br>
 ### score:\<objective\>
 名前にスコアを含ませます。<br>
 `/tag "Notch" add "rename:{name} [{score:point}]"`<br>
-変更後の結果: `Notch [64]`<br>
+変更後の結果 : `Notch [64]`<br>
