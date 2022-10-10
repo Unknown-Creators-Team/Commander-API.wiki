@@ -1,9 +1,9 @@
-### renameとは
+# rename
 rename(リネーム)を使うことでプレイヤーの表示名を変更できます
 
 ***
 
-### 使用例
+## 使用例
 
 ネームタグを変更する<br>
 `/tag "Notch" add "rename:Steve"`<br>
@@ -17,19 +17,19 @@ rename(リネーム)を使うことでプレイヤーの表示名を変更でき
 `/tag "Notch" add "rename:{name} [{score:health}]"`<br>
 変更後の結果: `Notch [20]`<br><br>
 
-### 注意
-* **チャットやメニューに表示されるユーザー名は変わりません。**
+## 注意
+* チャットやメニューに表示されるユーザー名は変わりません。
 
 ***
 
-### 変数
+## 変数
 変数を使用して、さらにネームタグをカスタマイズします。
 `"rename:`の後に`{}`を使用します。
-# name
+### name
 元の名前を含ませます。<br>
 `/tag "Notch" add "rename:God {name}"`<br>
 変更後の結果: `God Notch`<br>
-# score:<objective>
+### score:<objective>
 名前にスコアを含ませます。<br>
 `/tag "Notch" add "rename:{name} [{score:point}]"`<br>
 変更後の結果: `Notch [64]`<br>
