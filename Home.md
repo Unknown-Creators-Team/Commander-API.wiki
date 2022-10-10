@@ -1,5 +1,6 @@
-### Commander APIのWikiへようこそ！
-ここではCommander APIの変数や、使い方などについて書かれています<br>
-### Commander APIとは？
-マイクラ統合版のコマンドを使いやすく、そして拡張性に強みを置いたアドオンです<br>
-主にタグで管理ができます
+# Commander APIのWikiへようこそ！
+Commander APIの使い方を解説しています。<br>
+このWikiを呼んでもわからないときは、サポートサーバーで質問してください。
+サポートサーバー : https://discord.gg/QF3n85dr4P
+## Commander APIとは？
+マインクラフト統合版のコマンドを大幅に拡張するアドオンです。
