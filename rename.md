@@ -2,15 +2,15 @@ rename(リネーム)を使ってプレイヤーの表示名を変更しまう。
 
 ## 使用例
 
-ネームタグを変更する<br>
+# ネームタグを変更する<br>
 `/tag "Notch" add "rename:Steve"`<br>
 変更後の結果 : `Steve`<br><br>
 
-ネームタグの色を変更する<br>
+# ネームタグの色を変更する<br>
 `/tag "Notch" add "rename:§c{name}"`<br>
 変更後の結果 : `§cNotch`<br><br>
 
-ネームタグにスコアボードを追加する<br>
+# ネームタグにスコアボードを追加する<br>
 `/tag "Notch" add "rename:{name} [{score:health}]"`<br>
 変更後の結果 : `Notch [20]`<br><br>
 
