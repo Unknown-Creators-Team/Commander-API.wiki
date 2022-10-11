@@ -1,7 +1,6 @@
 # Commander APIのWikiへようこそ！
 Commander APIの使い方を解説しています。<br>
-このWikiを呼んでもわからないときは、サポートサーバーで質問してください。
-サポートサーバー : https://discord.gg/QF3n85dr4P
+このWikiを呼んでもわからないときは、[サポートサーバー](https://discord.gg/QF3n85dr4P)で質問してください。
 ## Commander APIとは？
 マインクラフト統合版のコマンドを大幅に拡張するアドオンです。
 ## 開発者
