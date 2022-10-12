@@ -29,8 +29,12 @@ rename(リネーム)を使ってプレイヤーの表示名を変更します。
 `/tag "Notch" add "rename:{name} [{score:point}]"`<br>
 変更後の結果 : `Notch [64]`<br>
 ### tag:\<tagName\>
-tagNameを含ませます。難しいので例を載せておきます。<br>
+タグを含ませます。<br>
 `/tag "Notch" add "rank:Admin"`<br>
-`/tag "Notch" add "rename:{tag:rank:Admin}"`<br>
-
-### lore
+`/tag "Notch" add "rename:[{tag:rank}] {name}"`<br>
+変更後の結果 : `[Admin] Notch`<br>
+### nl
+改行します。<br>
+`/tag "Notch" add "rename:{name}{nl}{score:health} health"`<br>
+変更後の結果 : `Notch`<br>
+　　　　　　 `20 health`
