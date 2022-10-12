@@ -37,4 +37,4 @@ rename(リネーム)を使ってプレイヤーの表示名を変更します。
 改行します。<br>
 `/tag "Notch" add "rename:{name}{nl}{score:health} health"`<br>
 変更後の結果 : `Notch`<br>
-　　　　　　 `20 health`
+　　　　　　`20 health`
