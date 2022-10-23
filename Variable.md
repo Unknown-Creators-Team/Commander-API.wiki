@@ -25,7 +25,7 @@ Notchの名前:
 Notch[100money]
 ```
 
-## tag - tagNameを含ませます。難しいので例を載せておきます。
+## tag - tagNameを含ませます
 ### 使用例
 `/tag "Notch" add "rank:Admin"`<br>
 `/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{tag:rank:Admin} の剣'}"`<br><br>
