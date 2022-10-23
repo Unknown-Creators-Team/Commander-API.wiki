@@ -1,5 +1,5 @@
 変数
-## name
+## name - プレイヤー名を挿入します
 ### 使用例
 `/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{name} の剣'}"`<br><br>
 剣の名前: 
@@ -7,7 +7,7 @@
 Notchの剣
 ```
 
-## nl
+## nl - 改行を挿入します
 ### 使用例()
 `/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{name} の剣{nl}v2'}"`<br><br>
 剣の名前: 
