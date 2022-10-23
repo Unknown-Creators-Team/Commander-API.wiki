@@ -20,14 +20,4 @@ Notch の剣
 ```
 
 ## 変数
-変数を使用すると元の名前を入れれたり、更にカスタマイズができます。
-### name
-元の名前を含ませます。<br>
-
-### score:\<objective\>
-スコアを含ませます。<br>
-
-### tag:\<tagName\>
-tagNameを含ませます。難しいので例を載せておきます。<br>
-`/tag "Notch" add "rank:Admin"`<br>
-`/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{tag:rank:Admin} の剣'}"`<br>
+[変数](https://github.com/191225/Commander-API/wiki/Variable) を使用することができます
