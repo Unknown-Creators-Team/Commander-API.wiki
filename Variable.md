@@ -18,7 +18,7 @@ v2
 
 ## score - Notchの所持しているスコアを挿入します
 ### 使用例
-`/tag "Notch" add "rename:{name}[{score:money}money]"`
+`/tag "Notch" add "rename:{name}[{score:money}money]"`<br><br>
 Notchの名前(Notchはmoneyを100持っているとする):
 ```
 Notch[100money]
