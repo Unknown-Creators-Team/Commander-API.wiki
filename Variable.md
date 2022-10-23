@@ -24,3 +24,13 @@ Notchの名前:
 ```
 Notch[100money]
 ```
+
+## tag - tagNameを含ませます。難しいので例を載せておきます。
+### 使用例
+`/tag "Notch" add "rank:Admin"`<br>
+`/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{tag:rank:Admin} の剣'}"`<br><br>
+剣の名前:
+※Notchが "rank:Admin" を所持している場合のみ、"Admin"に変わります 
+```
+Admin の剣
+```
