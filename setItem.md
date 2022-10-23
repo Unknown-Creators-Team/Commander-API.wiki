@@ -14,7 +14,10 @@ setItemを使用してプレイヤーにアイテムを渡します
 
 ### Notchに名前がついた剣を渡す
 `/tag @s add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{name} の剣'}"`<br><br>
-剣の名前 : `Notch の剣`
+剣の名前
+```
+Notch の剣
+```
 
 ## 変数
 変数を使用すると元の名前を入れれたり、更にカスタマイズができます。
