@@ -13,5 +13,11 @@ formを使ってプレイヤーにフォームを送信します
 ボタン１をクリックしたときにNotchにつくタグ : `タグ１`<br>
 ボタン２をクリックしたときにNotchにつくタグ : `タグ２`
 
+***
+
+`/tag "Notch" add "form:{'title':'ルール','body':'１．スパムをしない。{nl}２．暴言を言わない。{nl}３．不正行為をしない。{nl}{nl}{nl}{nl}{nl}{nl}{nl}', 'buttons':[{'text':'同意する','textures':'textures/ui/realms_green_check.png','tag':'agree'},{'text':'同意しない','textures':'textures/ui/realms_red_x.png'}]}"`<br><br>
+<img src="https://cdn.discordapp.com/attachments/1029008466913792050/1037072734926147584/unknown.png" width="600" alt="image"/><br>
+同意をクリックしたときにNotchにつくタグ : `agree`<br>
+
 ## 変数
 Coming Soon
