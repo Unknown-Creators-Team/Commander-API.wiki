@@ -24,7 +24,7 @@ setItemを使用してプレイヤーにアイテムを渡します
 ```
 /tag @s add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{name} の剣'}"
 ```
-剣の名前: `Notch の剣`
+剣の名前 : `Notch の剣`
 
 ## 変数
 [変数](https://github.com/191225/Commander-API/wiki/Variable) を使用することができます
