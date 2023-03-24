@@ -26,4 +26,4 @@ formを使ってプレイヤーにフォームを送信します
 「同意する」をクリックしたときにNotchにつくタグ : `agree`<br>
 
 ## 変数
-[コチラ](https://github.com/191225/Commander-API/wiki/%E5%A4%89%E6%95%B0)をご覧ください。
+[変数](https://github.com/191225/Commander-API/wiki/Variable) を使用することができます
