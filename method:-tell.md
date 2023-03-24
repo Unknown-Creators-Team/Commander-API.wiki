@@ -13,3 +13,6 @@
 /tag @a remove Capi:itemUse
 ```
 ![image](https://user-images.githubusercontent.com/93137582/227511937-3d6bc78a-ba1f-430c-af80-cffbd5c4f14d.png)
+
+## 変数
+[変数](https://github.com/191225/Commander-API/wiki/Variable) を使用することができます
