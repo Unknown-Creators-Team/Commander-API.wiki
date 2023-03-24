@@ -11,4 +11,4 @@
 ```
 /tag @a[tag=Capi:blockBreak] add "run:['setblock {score:Capi:blockBreakX} {score:Capi:blockBreakY} {score:Capi:blockBreakZ} {tag:blockBreak}','tag @s remove Capi:blockBreak']"
 ```
-![image](https://cdn.discordapp.com/attachments/961976284232167445/1088747862025842698/IMB_tFhnJU.gif)
+![](https://cdn.discordapp.com/attachments/961976284232167445/1088747862025842698/IMB_tFhnJU.gif)
