@@ -23,3 +23,6 @@
 
 ### [tell](https://github.com/191225/Commander-API/wiki/method:-tell)
 > プレイヤーにメッセージを送信します。
+
+### [setSlot](https://github.com/191225/Commander-API/wiki/method:-setSlot)
+> プレイヤーが選択中のスロットを変更します。
