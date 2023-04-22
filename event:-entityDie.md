@@ -22,3 +22,9 @@
 > プレイヤー以外が原因で死んだときに1加算されます。
 * **Capi:deathPlayer**
 > プレイヤーに倒されたときに1加算されます。
+
+## 使用例
+### K/Dをtellする。
+```
+/tag @s add "tell:{calc:{score:Capi:kill} / {score:Capi:death}}"
+```
