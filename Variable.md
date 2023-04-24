@@ -3,13 +3,13 @@
 ## 使用例
 ### name - プレイヤー名を挿入します
 ```
-/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{name} の剣'}"
+/tag "Notch" add "setItem:{item=minecraft:diamond_sword,name='{name} の剣'}"
 ```
 剣の名前: `Notchの剣`
 
 ### nl - 改行を挿入します
 ```
-/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{name} の剣{nl}v2'}"
+/tag "Notch" add "setItem:{item=minecraft:diamond_sword,name='{name} の剣{nl}v2'}"
 ```
 剣の名前: `Notchの剣`<br>
 `v2`
@@ -17,7 +17,7 @@
 ### tag - 持っているタグのコロンの右側を挿入します
 ```
 /tag "Notch" add "rank:Admin"
-/tag "Notch" add "setItem:{'item': 'minecraft:diamond_sword', 'name': '{tag:rank:Admin} の剣'}"
+/tag "Notch" add "setItem:{item=minecraft:diamond_sword,name='{tag:rank:Admin} の剣'}"
 ```
 剣の名前: `Admin の剣`
 
