@@ -26,8 +26,8 @@
 /scoreboard players set "Notch" money 100
 /tag "Notch" add "rename:{name}[{score:money}money]"
 ```
-Notchの名前: `Notch[100money]`
-
+Notchの名前: `Notch[100money]`<br>
+Version1.3.0から`{score:{name=name,object=object}}`のような構文でダミーオブジェクトを挿入できます。
 ### calc - 数値を計算します
 ```
 /tag "Notch" add "tell:{calc:1 + 1}, {calc:2 * 3}, {calc:2 ** 10}"
