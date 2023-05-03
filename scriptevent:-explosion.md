@@ -1,6 +1,6 @@
 爆発を発生させます。
 ### プロパティ
-* radius - 爆発の範囲 (string)
+* radius - 爆発の範囲 (string, 必須)
 * options - 爆発のオプション (object)<br>
 ┣ allow_under_water (boolean)<br>
 ┣ breaks_blocks (boolean)<br>
