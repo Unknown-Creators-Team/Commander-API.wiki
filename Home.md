@@ -1,7 +1,3 @@
-## Coming soon...
-> `/scriptevent`で使用可能な機能はまだWikiで紹介されていません！<br>
-> Wikiの準備完了までお待ちください。
-
 # Welcome to the Commander API Wiki!!
 Commander APIのWikiへようこそ！<br>
 このページではCommander APIで使える機能を細かく解説しています。<br>
@@ -28,11 +24,11 @@ Commander APIとは統合版のコマンドを大幅に拡張するアドオン�
 ④ `/function Capi_setup`を実行し、セットアップをする。<br>
 ⑤ `/function Capi_config`で設定する。(オプション)
 
-# event機能一覧
-イベントの機能一覧は[events](https://github.com/191225/Commander-API/wiki/events)にて確認できます。
-
-# method機能一覧
-メゾットの機能一覧は[methods](https://github.com/191225/Commander-API/wiki/methods)にて確認できます。
+# 機能
+イベントの機能一覧は[events](https://github.com/191225/Commander-API/wiki/events)にて確認できます。<br>
+メゾットの機能一覧は[methods](https://github.com/191225/Commander-API/wiki/methods)にて確認できます。<br>
+ScriptEventの機能一覧は[scriptevents](https://github.com/191225/Commander-API/wiki/scriptevents)にて確認できます。<br>
+設定の一覧は[configs](https://github.com/191225/Commander-API/wiki/configs)にて確認できます。
 
 # 変数
 テキストを置き換えることができる変数は[Variable](https://github.com/191225/Commander-API/wiki/Variable)にて確認できます。
