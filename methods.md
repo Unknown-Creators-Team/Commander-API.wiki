@@ -7,6 +7,9 @@
 ### [kill](https://github.com/191225/Commander-API/wiki/method:-kill)
 プレイヤーをkillします。
 
+### [knockback](https://github.com/191225/Commander-API/wiki/method:-knockback)
+knockbackを使用してプレイヤーをノックバックさせます。
+
 ### [rename](https://github.com/191225/Commander-API/wiki/method:-rename)
 ネームタグを変更します。
 
