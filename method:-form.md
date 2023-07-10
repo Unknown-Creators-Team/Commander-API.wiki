@@ -20,7 +20,7 @@ formを使ってプレイヤーにフォームを送信します
 ***
 
 ```
-/tag @s add "form:{title=ルール,body=１．スパムをしない。{nl}２．暴言を言わない。{nl}３．不正行為をしない。{nl}{nl}{nl}{nl}{nl}{nl}{nl},buttons=[{text=同意する,textures=textures/ui/realms_green_check.png,tag=agree},{text=同意しない,textures=textures/ui/realms_red_x.png}]}"
+/tag @s add "form:{title=ルール,body='１．スパムをしない。{nl}２．暴言を言わない。{nl}３．不正行為をしない。{nl}{nl}{nl}{nl}{nl}{nl}{nl}',buttons=[{text=同意する,textures=textures/ui/realms_green_check.png,tag=agree},{text=同意しない,textures=textures/ui/realms_red_x.png}]}"
 ```
 <img src="https://cdn.discordapp.com/attachments/1029008466913792050/1037072734926147584/unknown.png" alt="image"/><br>
 「同意する」をクリックしたときにNotchにつくタグ : `agree`<br>
