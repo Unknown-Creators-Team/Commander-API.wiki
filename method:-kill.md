@@ -2,7 +2,7 @@
 ## 使用例
 ### プレイヤーをkillします
 ```
-/tag "Notch" add kill
+/tag "Notch" add "kill:()"
 ```
 ## 警告
 * クリエイティブモードでもkillされます。
