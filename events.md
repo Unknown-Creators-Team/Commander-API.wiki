@@ -32,6 +32,7 @@
 プレイヤーがワールドに参加したときにトリガーされます。
 
 ### [PressurePlatePop](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-PressurePlatePop)
+プレイヤーが感圧版を踏み終えたときにトリガーされます。
 
 ### [PressurePlatePush](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-PressurePlatePush)
 プレイヤーが感圧版を踏み始めたときにトリガーされます。
@@ -44,3 +45,6 @@
 
 ### [tags](https://github.com/191225/Commander-API/wiki/event:-tags)
 特定のアクションによってつくタグ
+
+### [TripWireTrip](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-TripWireTrip)
+プレイヤーがフックに引っかかっているときにトリガーされます。
