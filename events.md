@@ -31,10 +31,10 @@
 ### [playerJoin](https://github.com/191225/Commander-API/wiki/event:-playerJoin)
 プレイヤーがワールドに参加したときにトリガーされます。
 
-### [pressurePlatePop](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-PressurePlatePop)
+### [pressurePlatePop](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-pressurePlatePop)
 プレイヤーが感圧版を踏み終えたときにトリガーされます。
 
-### [pressurePlatePush](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-PressurePlatePush)
+### [pressurePlatePush](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-pressurePlatePush)
 プレイヤーが感圧版を踏み始めたときにトリガーされます。
 
 ### [projectileHit](https://github.com/191225/Commander-API/wiki/event:-projectileHit)
@@ -46,8 +46,8 @@
 ### [tags](https://github.com/191225/Commander-API/wiki/event:-tags)
 特定のアクションによってつくタグ
 
-### [tripWireTrip](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-TripWireTrip)
-プレイヤーがフックに引っかかっているときにトリガーされます。
-
-### [targetBlockHit](https://github.com/Unknown-Creators-Team/Commander-API/wiki/events:-TargetBlockHit)
+### [targetBlockHit](https://github.com/Unknown-Creators-Team/Commander-API/wiki/events:-targetBlockHit)
 プレイヤーがターゲットブロックを発動させたときにトリガーします。
+
+### [tripWireTrip](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-tripWireTrip)
+プレイヤーがフックに引っかかっているときにトリガーされます。
