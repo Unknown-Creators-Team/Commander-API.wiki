@@ -1,17 +1,17 @@
 プレイヤーがターゲットブロックを発動させたときにトリガーします。
 ## tags
-* **Capi:tHit**
+* **Capi:target**
 > このイベントがトリガーされたときプレイヤーに追加されます。
 
 ## scores
-* **Capi:tHitX**
+* **Capi:targetX**
 > ターゲットブロックのX座標が代入されます。
 
-* **Capi:tHitY**
+* **Capi:targetY**
 > ターゲットブロックのY座標が代入されます。
 
-* **Capi:tHitZ**
+* **Capi:targetZ**
 > ターゲットブロックのZ座標が代入されます。
 
-* **Capi:tHitPower**
+* **Capi:targetPower**
 > ターゲットブロックのパワーが代入されます。
