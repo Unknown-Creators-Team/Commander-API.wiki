@@ -46,7 +46,7 @@
 ### [tags](https://github.com/191225/Commander-API/wiki/event:-tags)
 特定のアクションによってつくタグ
 
-### [targetBlockHit](https://github.com/Unknown-Creators-Team/Commander-API/wiki/events:-targetBlockHit)
+### [targetBlockHit](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-targetBlockHit)
 プレイヤーがターゲットブロックを発動させたときにトリガーします。
 
 ### [tripWireTrip](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-tripWireTrip)
