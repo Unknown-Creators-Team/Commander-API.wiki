@@ -48,3 +48,6 @@
 
 ### [TripWireTrip](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-TripWireTrip)
 プレイヤーがフックに引っかかっているときにトリガーされます。
+
+### [TargetBlockHit](https://github.com/Unknown-Creators-Team/Commander-API/wiki/events:-TargetBlockHit)
+プレイヤーがターゲットブロックを発動させたときにトリガーします。
