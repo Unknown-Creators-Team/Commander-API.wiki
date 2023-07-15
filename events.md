@@ -31,6 +31,11 @@
 ### [playerJoin](https://github.com/191225/Commander-API/wiki/event:-playerJoin)
 プレイヤーがワールドに参加したときにトリガーされます。
 
+### [PressurePlatePop](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-PressurePlatePop)
+
+### [PressurePlatePush](https://github.com/Unknown-Creators-Team/Commander-API/wiki/event:-PressurePlatePush)
+プレイヤーが感圧版を踏み始めたときにトリガーされます。
+
 ### [projectileHit](https://github.com/191225/Commander-API/wiki/event:-projectileHit)
 プレイヤーが投げ物(矢・トラインデント・ポーションなど)を投げたときにトリガーされます。
 
