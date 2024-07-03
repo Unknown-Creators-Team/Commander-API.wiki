@@ -38,7 +38,7 @@
 プレイヤーが感圧版を踏み始めたときにトリガーされます。
 
 ### [projectileHit](https://github.com/191225/Commander-API/wiki/event:-projectileHit)
-プレイヤーが投げ物(矢・トラインデント・ポーションなど)を投げたときにトリガーされます。
+プレイヤーが投げた投げ物(矢・トラインデント・ポーションなど)が着弾したときにトリガーされます。
 
 ### [scores](https://github.com/191225/Commander-API/wiki/event:-scores)
 特定のアクションによって設定されるスコア
